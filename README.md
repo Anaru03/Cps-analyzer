@@ -15,10 +15,6 @@ ejemplos/            archivos .cps de demostración
 docs/                documentación por módulo
 ```
 
-Los compañeros pueden desarrollar el Parser y la GUI sin depender de la consola:
-la integración debe realizarse mediante clases de servicio similares a
-`AnalizadorLexico` y objetos de resultado inmutables.
-
 ## Requisitos y ejecución
 
 - JDK 17 o superior
@@ -30,5 +26,5 @@ mvn exec:java -Dexec.args="ejemplos/archivo_correcto.cps"
 mvn exec:java -Dexec.args="ejemplos/error_lexico1.cps"
 ```
 
-La documentación específica del módulo de Jorge está en
+La documentación específica del módulo del Lexer está en
 [`docs/LEXER.md`](docs/LEXER.md).
