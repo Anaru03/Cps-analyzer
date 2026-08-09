@@ -4,6 +4,9 @@ import gt.edu.uvg.compiscript.lexer.AnalizadorLexico;
 import gt.edu.uvg.compiscript.lexer.ErrorLexico;
 import gt.edu.uvg.compiscript.lexer.ResultadoLexico;
 import gt.edu.uvg.compiscript.lexer.TokenReconocido;
+import gt.edu.uvg.compiscript.parser.AnalizadorSintactico;
+import gt.edu.uvg.compiscript.parser.ErrorSintactico;
+import gt.edu.uvg.compiscript.parser.ResultadoSintactico;
 
 import java.nio.file.Path;
 
@@ -36,6 +39,19 @@ public final class Main {
                     System.out.printf(
                             "Línea %d, columna %d, lexema «%s»: %s%n",
                             error.linea(), error.columna(), visible(error.lexema()), error.descripcion()
+                    );
+                }
+            }
+
+            ResultadoSintactico resultadoSintactico = new AnalizadorSintactico().analizar(Path.of(args[0]));
+            if (resultadoSintactico.esValido()) {
+                System.out.println("\nAnálisis sintáctico completado sin errores.");
+            } else {
+                System.out.println("\nERRORES SINTÁCTICOS");
+                for (ErrorSintactico error : resultadoSintactico.errores()) {
+                    System.out.printf(
+                            "Línea %d, columna %d, símbolo «%s»: %s%n",
+                            error.linea(), error.columna(), visible(error.token()), error.descripcion()
                     );
                 }
             }
