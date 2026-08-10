@@ -1,0 +1,217 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  font-family:
+    Inter,
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
+
+  background: #0f1117;
+  color: #f5f5f5;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+.app {
+  width: min(1100px, 92%);
+  margin: 0 auto;
+  padding: 70px 0;
+}
+
+header {
+  margin-bottom: 35px;
+}
+
+.eyebrow {
+  color: #9f7aea;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+h1 {
+  margin: 0;
+  font-size: 42px;
+}
+
+header > p:last-child {
+  color: #a9afbd;
+  margin-top: 10px;
+}
+
+.card {
+  background: #181b23;
+  border: 1px solid #2b303b;
+  border-radius: 14px;
+  padding: 25px;
+  margin-bottom: 25px;
+}
+
+.card h2 {
+  margin-top: 0;
+}
+
+.file-section {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin: 20px 0;
+}
+
+.file-button {
+  display: inline-block;
+  padding: 10px 16px;
+  background: #2b303b;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.file-button:hover {
+  background: #373d49;
+}
+
+.file-button input {
+  display: none;
+}
+
+.empty-file {
+  color: #818898;
+}
+
+.analyze-button {
+  border: 0;
+  border-radius: 8px;
+  padding: 11px 20px;
+  background: #7c3aed;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.analyze-button:hover {
+  background: #6d28d9;
+}
+
+.analyze-button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.application-error {
+  padding: 12px;
+  margin-top: 18px;
+  background: #3b161c;
+  border: 1px solid #7f1d1d;
+  border-radius: 8px;
+  color: #fecaca;
+}
+
+.result-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.counters {
+  display: flex;
+  gap: 10px;
+}
+
+.counters span {
+  background: #252933;
+  padding: 7px 12px;
+  border-radius: 7px;
+  color: #c8cdd8;
+}
+
+.success {
+  margin-top: 20px;
+  padding: 20px;
+  background: #112b22;
+  border: 1px solid #1f6f50;
+  border-radius: 10px;
+}
+
+.success strong {
+  color: #6ee7b7;
+}
+
+.success p {
+  margin-bottom: 0;
+  color: #b6c8c0;
+}
+
+.table-container {
+  overflow-x: auto;
+  margin-top: 20px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  text-align: left;
+  padding: 13px;
+  border-bottom: 1px solid #30343e;
+}
+
+th {
+  color: #a9afbd;
+  font-size: 13px;
+  text-transform: uppercase;
+}
+
+td {
+  color: #e2e5ea;
+}
+
+code {
+  background: #252933;
+  padding: 4px 7px;
+  border-radius: 5px;
+}
+
+.badge {
+  display: inline-block;
+  padding: 5px 9px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.badge.lexico {
+  background: #3b161c;
+  color: #fca5a5;
+}
+
+.badge.sintactico {
+  background: #30220d;
+  color: #fcd34d;
+}
+
+@media (max-width: 650px) {
+  .file-section,
+  .result-header,
+  .counters {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  h1 {
+    font-size: 32px;
+  }
+}
