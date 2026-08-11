@@ -323,7 +323,14 @@ En `ejemplos/` se incluyen archivos `.cps` para probar diferentes escenarios:
 | `error_parser1.cps` | Prueba de errores sintácticos |
 | `error_parser2.cps` | Prueba adicional del parser |
 | `varios_errores.cps` | Prueba de recuperación ante múltiples errores |
-
+| `baja_correcto.cps` | Complejidad baja sin errores |
+| `baja_errores_lexicos.cps` | Complejidad baja con al menos tres errores léxicos |
+| `baja_errores_sintacticos.cps` | Complejidad baja con al menos tres errores sintácticos |
+| `baja_errores_mixtos.cps` | Complejidad baja con errores léxicos y sintácticos |
+| `media_correcto.cps` | Complejidad media sin errores |
+| `media_errores_lexicos.cps` | Complejidad media con al menos tres errores léxicos |
+| `media_errores_sintacticos.cps` | Complejidad media con al menos tres errores sintácticos |
+| `media_errores_mixtos.cps` | Complejidad media con errores léxicos y sintácticos |
 ---
 
 # Pruebas automatizadas
